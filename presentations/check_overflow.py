@@ -3,6 +3,11 @@ and reports shapes whose text does not fit, or that leave the slide bounds.
 
 Usage:  python check_overflow.py [deck.pptx]
 """
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import glob
 import os
 import sys
