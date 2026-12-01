@@ -1,102 +1,70 @@
 # Session 1 — Resources
 
-Organized by topic. Review and practice each before presenting.
+Use these in order. The first group supports the core beginner path; the second group is optional reference material.
 
-## How HTML Works
+## Core path
 
 **MDN — Basic HTML syntax**
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax
 
-- Type: official tutorial with examples.
-- Use it to explain: what HTML is, elements, and how the browser reads markup.
+Use it for elements, nesting, attributes, and the first document.
 
-**MDN — Structuring content with HTML**
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+**MDN — Document structure**
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents
 
-## Document Structure
-
-**MDN — What's in the head? Metadata in HTML**
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata
-
-- Use it for: the `charset`, viewport, `<title>`, description, and Open Graph tags.
-- Practice: write the mandatory head from memory (charset, viewport, title, `lang`).
-
-## Tags, Elements & Attributes
-
-**MDN — HTML elements reference**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
-
-**MDN — HTML attribute reference**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes
-
-- Use it for: looking up void elements, boolean attributes, and per-element attributes.
-
-## Text Content
+Use it for doctype, `html`, `head`, `body`, headings, and page sections.
 
 **MDN — Headings and paragraphs**
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs
 
-**MDN — Inline text semantics**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
-
-- Use it for: heading outline, `<p>`, `<strong>`, `<em>`, `<small>`, `<mark>`, `<del>`, `<code>`.
-
-## Links
+Use it to practice heading order and paragraphs.
 
 **MDN — Creating hyperlinks**
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_hyperlinks
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links
 
-- Use it for: `href`, fragment links, `target`/`rel`, `mailto:`, `tel:`, and the `download` attribute.
-
-## Paths & File Structure
+Use it for `href`, absolute URLs, relative paths, and fragment links.
 
 **MDN — Dealing with files**
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files
 
-- Use it for: relative vs absolute paths, `../`, and a sensible folder layout.
-
-## Images
+Use it to practice `./`, `../`, and a simple project folder.
 
 **MDN — Images in HTML**
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images
 
-**MDN — Responsive images**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images
-
-**MDN — The img element**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img
-
-- Use it for: `alt`, `width`/`height`, `loading`, `decoding`, `srcset`/`sizes`, and `<picture>`.
-
-## Lists
+Use it for `src`, meaningful `alt`, decorative images, and image dimensions.
 
 **MDN — HTML lists**
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_lists
 
-**MDN — The ul element**
-https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ul
+Use it for `ul`, `ol`, `li`, and nested lists.
 
-- Use it for: `<ul>`, `<ol>` attributes (`start`, `reversed`), nested lists, and `<dl>`.
+## Optional / good to know
 
-## Entities
+**MDN — Webpage metadata**
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata
 
-**MDN — Character reference**
+Read later for descriptions, icons, and social-sharing metadata.
+
+**MDN — Responsive images**
+https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images
+
+Search later for `srcset`, `sizes`, and `<picture>`.
+
+**MDN — The `img` element**
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img
+
+Use as a reference for `loading`, `decoding`, and the full attribute list.
+
+**MDN — Character references**
 https://developer.mozilla.org/en-US/docs/Glossary/Character_reference
 
-- Use it for: named and numeric entities, `&nbsp;`, and the bidi controls (`&lrm;`, `&rlm;`).
+Use only when an exercise needs entities such as `&nbsp;`.
 
-## General HTML review
+## Suggested preparation
 
-**freeCodeCamp — Learn HTML: Beginner's Course**
-https://www.freecodecamp.org/news/learn-html-beginners-course/
-
-- Type: beginner course with video instruction.
-- Use it for: reviewing fundamentals and seeing extra examples of semantic elements and structure.
-
-## Suggested preparation order
-
-1. Read **Basic HTML syntax**, then build the minimum document from memory.
-2. Read **What's in the head?**, then write the mandatory head without looking.
-3. Read **Creating hyperlinks** and practice relative paths end to end.
-4. Read **Images in HTML** and **HTML lists**, then build the profile-page demo.
-5. Skim the reference pages for any element you need details on.
+1. Build the minimum document without looking.
+2. Mark up a short profile with headings and paragraphs.
+3. Add a navigation list and a fragment link.
+4. Add one meaningful image and one decorative image.
+5. Validate the finished demo before class.
