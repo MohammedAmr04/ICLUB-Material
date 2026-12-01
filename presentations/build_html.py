@@ -4,6 +4,7 @@ Run:  python build_html.py
 Out:  html-bootcamp.pptx
 """
 
+import utils.net
 import os
 
 from deck import (
